@@ -1,0 +1,21 @@
+{
+  "name": "@experiment/demo-bun-prisma",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev --name init",
+    "dev": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@experiment/prisma-adapter-bun-postgres": "workspace:*",
+    "@prisma/client": "7.2.0"
+  },
+  "devDependencies": {
+    "prisma": "7.2.0"
+  },
+  "prisma": {
+    "schema": "prisma/schema.prisma"
+  }
+}
+

@@ -1,0 +1,6 @@
+node_modules
+.env
+
+# Prisma demo outputs
+packages/demo/generated
+

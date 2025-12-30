@@ -1,0 +1,14 @@
+{
+  "name": "experiment-bun-prisma",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "demo": "bun --cwd packages/demo run dev",
+    "demo:generate": "bun --cwd packages/demo run generate",
+    "demo:migrate": "bun --cwd packages/demo run migrate"
+  }
+}
+
